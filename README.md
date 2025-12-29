@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Gleyson Mendes
 
-<!--
-**gleysonmendes-dev/gleysonmendes-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor de Software em formação  
+📚 Estudando lógica de programação, algoritmos e boas práticas  
+🚀 Focado em evolução contínua e projetos práticos  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias e estudos
+- Lógica de Programação
+- Algoritmos
+- Git & GitHub
+- (Em breve: JavaScript / Python / outra linguagem)
+
+---
+
+## 📂 O que você vai encontrar aqui
+- Repositórios de estudo
+- Exercícios práticos
+- Projetos simples para aprendizado
+- Evolução contínua ao longo do tempo
+
+---
+
+## 📫 Contato
+- Email: **gleysonmendes.dev@gmail.com**
+- GitHub: [github.com/gleysonmendes-dev](https://github.com/gleysonmendes-dev)
+
+---
+
+⭐ Sinta-se à vontade para acompanhar minha evolução!
